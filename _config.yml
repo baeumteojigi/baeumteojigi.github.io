@@ -1,5 +1,15 @@
-# Group images in the repository while keeping published URLs unchanged.
+# site 아래에서 자료를 나눈다. 웹 주소를 유지하려면 각 permalink를 그대로 둔다.
+collections_dir: site
 collections:
+  # 배움터지기 상표와 활동 사진
   profile_media:
     output: true
     permalink: "/:path"
+  # 검색 로봇 설정과 사이트맵
+  search:
+    output: true
+    permalink: "/:path"
+  # 교육·연구 도구
+  tools:
+    output: true
+    permalink: "/tools/:path"
